@@ -1,0 +1,17 @@
+[
+  {
+    "match": ".well-known",
+    "ignore": false,
+    "headers": {
+      "Access-Control-Allow-Origin": "*"
+    }
+  },
+  {
+    "match": ".well-known/ic-domains",
+    "ignore": false,
+    "headers": {
+      "Access-Control-Allow-Origin": "*",
+      "Content-Type": "text/plain"
+    }
+  }
+]

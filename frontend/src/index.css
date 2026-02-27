@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Barlow:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Tribe Fitness Co. — Light Mode */
+    --background: oklch(0.98 0.002 60);
+    --foreground: oklch(0.12 0.01 30);
+
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.12 0.01 30);
+
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.12 0.01 30);
+
+    /* Primary: Deep Black / Charcoal */
+    --primary: oklch(0.13 0.01 30);
+    --primary-foreground: oklch(0.98 0.002 60);
+
+    /* Secondary: Medium Gray */
+    --secondary: oklch(0.92 0.005 60);
+    --secondary-foreground: oklch(0.13 0.01 30);
+
+    /* Accent: Tribe Orange-Red */
+    --accent: oklch(0.60 0.22 32);
+    --accent-foreground: oklch(1 0 0);
+
+    --muted: oklch(0.94 0.004 60);
+    --muted-foreground: oklch(0.50 0.01 30);
+
+    --destructive: oklch(0.55 0.22 25);
+    --destructive-foreground: oklch(1 0 0);
+
+    --border: oklch(0.88 0.005 60);
+    --input: oklch(0.88 0.005 60);
+    --ring: oklch(0.60 0.22 32);
+
+    --success: oklch(0.60 0.18 145);
+    --success-foreground: oklch(1 0 0);
+
+    --warning: oklch(0.75 0.18 75);
+    --warning-foreground: oklch(0.13 0.01 30);
+
+    --radius: 0.25rem;
+
+    /* Brand-specific tokens */
+    --tribe-orange: oklch(0.60 0.22 32);
+    --tribe-orange-light: oklch(0.68 0.20 38);
+    --tribe-orange-dark: oklch(0.50 0.22 28);
+    --tribe-black: oklch(0.10 0.01 30);
+    --tribe-charcoal: oklch(0.18 0.01 30);
+    --tribe-dark-gray: oklch(0.25 0.01 30);
+    --tribe-mid-gray: oklch(0.45 0.01 30);
+    --tribe-light-gray: oklch(0.92 0.005 60);
+    --tribe-white: oklch(1 0 0);
+    --tribe-off-white: oklch(0.97 0.003 60);
+  }
+
+  .dark {
+    --background: oklch(0.10 0.01 30);
+    --foreground: oklch(0.95 0.003 60);
+
+    --card: oklch(0.15 0.01 30);
+    --card-foreground: oklch(0.95 0.003 60);
+
+    --popover: oklch(0.15 0.01 30);
+    --popover-foreground: oklch(0.95 0.003 60);
+
+    --primary: oklch(0.95 0.003 60);
+    --primary-foreground: oklch(0.10 0.01 30);
+
+    --secondary: oklch(0.22 0.01 30);
+    --secondary-foreground: oklch(0.95 0.003 60);
+
+    --accent: oklch(0.60 0.22 32);
+    --accent-foreground: oklch(1 0 0);
+
+    --muted: oklch(0.20 0.01 30);
+    --muted-foreground: oklch(0.60 0.01 30);
+
+    --destructive: oklch(0.55 0.22 25);
+    --destructive-foreground: oklch(1 0 0);
+
+    --border: oklch(0.25 0.01 30);
+    --input: oklch(0.25 0.01 30);
+    --ring: oklch(0.60 0.22 32);
+
+    --success: oklch(0.60 0.18 145);
+    --success-foreground: oklch(1 0 0);
+
+    --warning: oklch(0.75 0.18 75);
+    --warning-foreground: oklch(0.13 0.01 30);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.04em;
+    font-weight: 400;
+  }
+}
+
+@layer utilities {
+  /* Tribe orange glow */
+  .glow-orange {
+    box-shadow: 0 0 20px oklch(0.60 0.22 32 / 0.4), 0 0 40px oklch(0.60 0.22 32 / 0.2);
+  }
+
+  /* Text gradient */
+  .text-gradient-orange {
+    background: linear-gradient(135deg, oklch(0.68 0.20 38), oklch(0.50 0.22 28));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Tribe button base */
+  .btn-tribe {
+    @apply inline-flex items-center justify-center font-semibold tracking-widest uppercase transition-all duration-200;
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.12em;
+  }
+
+  /* Announcement bar */
+  .announcement-bar {
+    background-color: oklch(0.10 0.01 30);
+    color: oklch(0.95 0.003 60);
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+
+  /* Section divider */
+  .section-divider {
+    height: 3px;
+    background: linear-gradient(90deg, oklch(0.60 0.22 32), oklch(0.50 0.22 28));
+  }
+
+  /* Fade in animation */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  /* Slide up animation */
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+
+  /* Hover lift */
+  .hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px oklch(0.10 0.01 30 / 0.15);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Add Shop link to Navbar header",
+  "projectName": "Tribe Fitness Co",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Add a 'Shop' navigation link to the Navbar header that navigates to the /products page. The link should follow the existing desktop dropdown nav link styling and also appear in the mobile menu.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "give me header link"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Shop' link is visible in the desktop Navbar navigation area",
+        "Clicking the 'Shop' link navigates to the /products page",
+        "The 'Shop' link appears in the mobile menu as well",
+        "The link styling is consistent with existing Navbar navigation links"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or any files under frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Adding new pages or routes",
+    "Changing the overall Navbar layout or design",
+    "Adding dropdown menus or sub-navigation"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

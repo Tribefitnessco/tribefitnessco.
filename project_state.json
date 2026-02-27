@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Tribe Fitness Co. app project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add a 'Shop' navigation link to the Navbar header that navigates to the /products page. The link should follow the existing desktop dropdown nav link styling and also appear in the mobile menu.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Tribe Fitness Co.",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

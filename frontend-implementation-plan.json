@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add Shop link to Navbar header",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Add a 'Shop' navigation link to the Navbar header that navigates to the /products page, visible in both desktop dropdown navigation and mobile menu",
+      "acceptanceCriteria": [
+        "A 'Shop' link is visible in the desktop Navbar navigation area",
+        "Clicking the 'Shop' link navigates to the /products page",
+        "The 'Shop' link appears in the mobile menu as well",
+        "The link styling is consistent with existing Navbar navigation links"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Add a 'Shop' navigation link to both the desktop dropdown navigation menu (inside DropdownMenuContent) and the mobile menu (inside Sheet mobile menu list). The desktop link should use DropdownMenuItem with Link component navigating to '/products', and the mobile link should use an <a> tag with onClick handler that closes the mobile menu and navigates to '/products' via router.navigate. Ensure the link styling matches existing navigation items (Train, About) in both contexts."
+        }
+      ]
+    }
+  ]
+}
